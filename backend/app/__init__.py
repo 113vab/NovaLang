@@ -1,0 +1,1 @@
+"""NovaLang FastAPI application package."""
